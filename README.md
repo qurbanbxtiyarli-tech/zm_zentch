@@ -1,4 +1,8 @@
-# Zentch PWA
+# zm_zentch
+
+zentch platform
+
+## Zentch PWA
 
 Zentch is a mobile-first, installable web app that can be hosted as a static
 site on GitHub Pages. The existing interface is kept; posts and profile data
