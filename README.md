@@ -10,9 +10,9 @@ are saved in the browser on the current device.
 
 ## GitHub Pages
 
-Push this project to a GitHub repository's `main` branch. The workflow in
-`.github/workflows/pages.yml` publishes the site automatically. If Pages is
-not enabled for the repository yet, select **Settings → Pages → GitHub Actions**.
+In **Settings → Pages**, select **Deploy from a branch**, then choose `main`
+and `/(root)`. GitHub Pages publishes the site automatically when `main` is
+updated.
 
 ## Local preview
 
